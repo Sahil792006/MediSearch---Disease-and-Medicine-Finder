@@ -21,7 +21,7 @@ const SignupModal = ({ onClose = () => {}, onSwitchToLogin }) => {
 
     try {
       // Correct endpoint for json-server-auth
-      const res = await fetch("https://medisearch-disease-and-medicine-finder.onrender.com/users", {
+      const res = await fetch("https://medisearch-disease-and-medicine-finder.onrender.com/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 
