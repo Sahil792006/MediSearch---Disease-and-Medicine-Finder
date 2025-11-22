@@ -23,7 +23,7 @@ const SymptomAnalyzer = () => {
     setSaveStatus(null); // Reset save status on new search
 
     try {
-      const res = await fetch('http://localhost:5000/symptoms');
+      const res = await fetch('https://medisearch-disease-and-medicine-finder.onrender.com/symptoms');
       if (!res.ok) throw new Error("Failed to connect to database");
       
       const allData = await res.json();
@@ -68,7 +68,7 @@ const SymptomAnalyzer = () => {
     };
 
     try {
-      await fetch("https://medisearch-disease-and-medicine-finder.onrender.com/symptoms", {
+      await fetch("https://medisearch-disease-and-medicine-finder.onrender.com/history", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newRecord)

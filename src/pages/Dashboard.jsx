@@ -15,7 +15,7 @@ const Dashboard = () => {
       return;
     }
 
-    fetch(`https://medisearch-disease-and-medicine-finder.onrender.com=${user.id}`)
+    fetch(`https://medisearch-disease-and-medicine-finder.onrender.com/history?userId=${user.id}`)
       .then((res) => {
         if (!res.ok) {
           throw new Error("Could not fetch history. Is 'history' inside db.json?");
