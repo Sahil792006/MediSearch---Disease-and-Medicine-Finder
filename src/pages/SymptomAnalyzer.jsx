@@ -68,7 +68,7 @@ const SymptomAnalyzer = () => {
     };
 
     try {
-      await fetch("https://medisearch-disease-and-medicine-finder.onrender.com", {
+      await fetch("https://medisearch-disease-and-medicine-finder.onrender.com/symptoms", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newRecord)
