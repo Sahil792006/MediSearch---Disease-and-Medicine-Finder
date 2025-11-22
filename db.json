@@ -1,0 +1,387 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "sahil",
+      "email": "sahil@example.com",
+      "password": "pass",
+      "avatarUrl": "https://placehold.co/40x40/3182ce/FFFFFF?text=S"
+    },
+    {
+      "id": "2",
+      "username": "jane",
+      "email": "jane@example.com",
+      "password": "doe",
+      "avatarUrl": "https://placehold.co/40x40/FF6F61/FFFFFF?text=J"
+    },
+    {
+      "username": "123",
+      "email": "123@gmail.com",
+      "password": "123",
+      "avatarUrl": "https://placehold.co/40x40/3182ce/FFFFFF?text=1",
+      "id": "AtT4tik"
+    },
+    {
+      "email": "hi@gmail.com",
+      "password": "$2a$10$VZX0ANO94b/vsVfiqlbFq.q41cXYY3XUUdE/R8sSrZzdvRXB5waWe",
+      "username": "hi",
+      "avatarUrl": "https://ui-avatars.com/api/?name=hi&background=random",
+      "id": "LBURcIf"
+    },
+    {
+      "email": "sahill@example.com",
+      "password": "$2a$10$N/n.tGvTQJfyxM5wOlhyF.bYOAnSiS6DjB/HOR71Hp0T6rYwhxqJm",
+      "username": "sahil",
+      "avatarUrl": "https://ui-avatars.com/api/?name=sahil&background=random",
+      "id": "gmMyNtG"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "1",
+      "name": "fever",
+      "possible_causes": [
+        "Viral Infection",
+        "Flu",
+        "Malaria",
+        "COVID-19"
+      ],
+      "suggested_medicines": [
+        "Paracetamol",
+        "Ibuprofen"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "cough",
+      "possible_causes": [
+        "Cold",
+        "Flu",
+        "Bronchitis",
+        "Allergy"
+      ],
+      "suggested_medicines": [
+        "Cough Syrup",
+        "Lozenges",
+        "Antihistamine"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "headache",
+      "possible_causes": [
+        "Stress",
+        "Dehydration",
+        "Migraine",
+        "Lack of Sleep"
+      ],
+      "suggested_medicines": [
+        "Aspirin",
+        "Ibuprofen",
+        "Water"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "cold",
+      "possible_causes": [
+        "Viral Infection",
+        "Weather Change",
+        "Allergy"
+      ],
+      "suggested_medicines": [
+        "Antihistamine",
+        "Decongestant"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "sore throat",
+      "possible_causes": [
+        "Viral Infection",
+        "Tonsillitis",
+        "Allergy"
+      ],
+      "suggested_medicines": [
+        "Warm Salt Water Gargle",
+        "Throat Lozenges",
+        "Paracetamol"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "fatigue",
+      "possible_causes": [
+        "Anemia",
+        "Lack of Sleep",
+        "Thyroid Disorder",
+        "Depression"
+      ],
+      "suggested_medicines": [
+        "Iron Supplements",
+        "Multivitamins"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "nausea",
+      "possible_causes": [
+        "Food Poisoning",
+        "Indigestion",
+        "Pregnancy",
+        "Motion Sickness"
+      ],
+      "suggested_medicines": [
+        "Ondansetron",
+        "ORS"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "vomiting",
+      "possible_causes": [
+        "Food Poisoning",
+        "Stomach Infection",
+        "Migraine"
+      ],
+      "suggested_medicines": [
+        "Ondansetron",
+        "ORS"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "diarrhea",
+      "possible_causes": [
+        "Food Poisoning",
+        "Stomach Infection",
+        "Contaminated Water"
+      ],
+      "suggested_medicines": [
+        "ORS",
+        "Zinc Tablets",
+        "Loperamide"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "constipation",
+      "possible_causes": [
+        "Low Fiber Diet",
+        "Dehydration",
+        "Lack of Exercise"
+      ],
+      "suggested_medicines": [
+        "Laxatives",
+        "Fiber Supplements"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "shortness of breath",
+      "possible_causes": [
+        "Asthma",
+        "Allergy",
+        "Anxiety",
+        "Heart Problems"
+      ],
+      "suggested_medicines": [
+        "Inhaler (as prescribed)",
+        "Antihistamine"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "chest pain",
+      "possible_causes": [
+        "Gas",
+        "Muscle Strain",
+        "Heart Issue"
+      ],
+      "suggested_medicines": [
+        "Antacid",
+        "Pain Reliever"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "back pain",
+      "possible_causes": [
+        "Muscle Strain",
+        "Wrong Posture",
+        "Spinal Disc Issue"
+      ],
+      "suggested_medicines": [
+        "Ibuprofen",
+        "Muscle Relaxant"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "dizziness",
+      "possible_causes": [
+        "Low Blood Pressure",
+        "Dehydration",
+        "Vertigo"
+      ],
+      "suggested_medicines": [
+        "ORS",
+        "Meclizine"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "itching",
+      "possible_causes": [
+        "Allergy",
+        "Skin Irritation",
+        "Insect Bite"
+      ],
+      "suggested_medicines": [
+        "Antihistamine",
+        "Calamine Lotion"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "rash",
+      "possible_causes": [
+        "Allergy",
+        "Infection",
+        "Heat Rash"
+      ],
+      "suggested_medicines": [
+        "Calamine Lotion",
+        "Antihistamine"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "joint pain",
+      "possible_causes": [
+        "Arthritis",
+        "Injury",
+        "Vitamin D Deficiency"
+      ],
+      "suggested_medicines": [
+        "Ibuprofen",
+        "Vitamin D"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "swelling",
+      "possible_causes": [
+        "Injury",
+        "Allergy",
+        "Infection"
+      ],
+      "suggested_medicines": [
+        "Cold Compress",
+        "Ibuprofen"
+      ]
+    },
+    {
+      "id": "19",
+      "name": "burning urination",
+      "possible_causes": [
+        "Urinary Tract Infection",
+        "Dehydration"
+      ],
+      "suggested_medicines": [
+        "Antibiotics (doctor prescribed)",
+        "Water Intake"
+      ]
+    },
+    {
+      "id": "20",
+      "name": "loss of appetite",
+      "possible_causes": [
+        "Food Infection",
+        "Stress",
+        "Liver Problems"
+      ],
+      "suggested_medicines": [
+        "Digestive Enzymes",
+        "ORS"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "name": "sahil",
+      "email": "sahil@gmail.com",
+      "subject": "feedback",
+      "message": "really nice app",
+      "timestamp": "2025-11-20T18:13:07.421Z",
+      "id": 1
+    },
+    {
+      "id": "d730",
+      "name": "xyz",
+      "email": "xyz@gmail",
+      "subject": "feedback",
+      "message": "ansdjkaa",
+      "timestamp": "2025-11-21T11:09:45.901Z"
+    },
+    {
+      "id": "9c5d",
+      "name": "zyx",
+      "email": "zyx@gmail.com",
+      "subject": "feedback",
+      "message": "sakdajkdwkjndjw",
+      "timestamp": "2025-11-21T11:15:55.008Z"
+    },
+    {
+      "name": "xyz",
+      "email": "xyz@gmail.com",
+      "subject": "feedbacka",
+      "message": "nsdwqnkdansdhw",
+      "timestamp": "2025-11-22T09:44:45.724Z",
+      "id": 2
+    }
+  ],
+  "history": [
+    {
+      "userId": "gmMyNtG",
+      "symptom": "headache",
+      "result": {
+        "id": "3",
+        "name": "headache",
+        "possible_causes": [
+          "Stress",
+          "Dehydration",
+          "Migraine",
+          "Lack of Sleep"
+        ],
+        "suggested_medicines": [
+          "Aspirin",
+          "Ibuprofen",
+          "Water"
+        ]
+      },
+      "date": "2025-11-22T10:04:35.484Z",
+      "id": 1
+    },
+    {
+      "userId": "gmMyNtG",
+      "symptom": "fever",
+      "result": {
+        "id": "1",
+        "name": "fever",
+        "possible_causes": [
+          "Viral Infection",
+          "Flu",
+          "Malaria",
+          "COVID-19"
+        ],
+        "suggested_medicines": [
+          "Paracetamol",
+          "Ibuprofen"
+        ]
+      },
+      "date": "2025-11-22T10:05:54.810Z",
+      "id": 2
+    }
+  ]
+}
