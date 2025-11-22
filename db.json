@@ -341,47 +341,5 @@
       "id": 2
     }
   ],
-  "history": [
-    {
-      "userId": "gmMyNtG",
-      "symptom": "headache",
-      "result": {
-        "id": "3",
-        "name": "headache",
-        "possible_causes": [
-          "Stress",
-          "Dehydration",
-          "Migraine",
-          "Lack of Sleep"
-        ],
-        "suggested_medicines": [
-          "Aspirin",
-          "Ibuprofen",
-          "Water"
-        ]
-      },
-      "date": "2025-11-22T10:04:35.484Z",
-      "id": 1
-    },
-    {
-      "userId": "gmMyNtG",
-      "symptom": "fever",
-      "result": {
-        "id": "1",
-        "name": "fever",
-        "possible_causes": [
-          "Viral Infection",
-          "Flu",
-          "Malaria",
-          "COVID-19"
-        ],
-        "suggested_medicines": [
-          "Paracetamol",
-          "Ibuprofen"
-        ]
-      },
-      "date": "2025-11-22T10:05:54.810Z",
-      "id": 2
-    }
-  ]
+  "history": []
 }

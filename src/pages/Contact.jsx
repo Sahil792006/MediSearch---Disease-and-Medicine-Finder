@@ -81,7 +81,7 @@ const Contact = () => {
     const payload = { ...formData, timestamp: new Date().toISOString() };
 
     try {
-      const response = await fetch("http://localhost:5000/messages", {
+      const response = await fetch("https://medisearch-disease-and-medicine-finder.onrender.com", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
